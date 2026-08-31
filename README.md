@@ -33,15 +33,18 @@ uv run python run.py --sensitivity      # Sensitivity analysis
 
 Results are saved to `results/`, figures to `figures/`.
 
-## Citing
+## Citation
+
+If you find this repository useful, consider giving it a star.
+The bibtex entry for citing this work is below.
 
 ```bibtex
-@misc{perezpineiro2026home,
-    title         = {Home Battery Dispatch under a Tiered Peak Power Tariff},
-    author        = {David P\'erez-Pi\~neiro and Sigurd Skogestad and Stephen Boyd},
-    year          = {2026},
-    eprint        = {2307.07580},
-    archivePrefix = {arXiv},
-    primaryClass  = {math.OC}
+@article{perez2026home,
+  title={Home battery dispatch under a tiered peak power tariff},
+  author={P{\'e}rez-Pi{\~n}eiro, David and Skogestad, Sigurd and Boyd, Stephen},
+  journal={Optimization and Engineering},
+  pages={1--21},
+  year={2026},
+  publisher={Springer}
 }
 ```
